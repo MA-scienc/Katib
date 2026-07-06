@@ -1,0 +1,1 @@
+Translate this Urdu/English audio into Roman English text. IMPORTANT RULES: 1. Transcribe the audio faithfully word-for-word. 2. DO NOT repeat the same sentences over and over. Give a continuous transcript.

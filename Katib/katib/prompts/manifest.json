@@ -1,0 +1,16 @@
+{
+  "prompts": {
+    "transcription_prompt": {
+      "active_version": "v1",
+      "description": "System prompt instructing the LLM to faithfully transcribe audio without hallucination loops."
+    },
+    "transcription_spans_prompt": {
+      "active_version": "v1",
+      "description": "Structured phrase-level tagged spans for the notes pipeline."
+    },
+    "notes_editor_prompt": {
+      "active_version": "v1",
+      "description": "ID-only organization of teacher commentary for lesson notes."
+    }
+  }
+}

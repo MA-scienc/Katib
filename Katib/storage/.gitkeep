@@ -1,0 +1,3 @@
+# Storage directory – .gitkeep
+# This directory is used for local runtime storage (logs, cache, temp files).
+# Contents are excluded from version control via .gitignore.
